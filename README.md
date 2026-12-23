@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🎓 Gestion des étudiants
 
 <p align="center">
