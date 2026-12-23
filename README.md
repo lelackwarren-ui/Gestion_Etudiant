@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🎓 GESTION DES ÉTUDIANTS
 
 ## 📌 Présentation du projet
